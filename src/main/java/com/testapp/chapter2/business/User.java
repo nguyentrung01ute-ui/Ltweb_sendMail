@@ -4,15 +4,16 @@
  */
 package com.testapp.chapter2.business;
 
+import jakarta.persistence.*;
+
 import java.io.Serializable;
 
-/**
- *
- * @author Admin
- */
+@Entity
+@Table(name = "user_jpa")
 public class User implements Serializable{
     private String firstName;
-    private String lastName; 
+    private String lastName;
+    @Id
     private String email; 
     
     public User () {
